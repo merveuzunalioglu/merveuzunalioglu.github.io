@@ -5,16 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Dr. Merve Uzunalioğlu — Researcher &amp; Consultant</title>
   <meta name="description" content="Dr. Merve Uzunalioğlu — Social policy researcher, evaluator and consultant specialising in gender, family policy and work-life reconciliation. Based in London.">
-<meta name="author" content="Merve Uzunalioğlu">
+  <meta name="author" content="Merve Uzunalioğlu">
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-YBCDT87Y4L"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
+    gtag('config', 'G-YBCDT87Y4L');
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -77,11 +78,6 @@
     .work-card-num { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; font-weight: 300; color: var(--lightgray); margin-bottom: 1rem; line-height: 1; }
     .work-card-title { font-size: 1rem; font-weight: 500; color: var(--navy); margin-bottom: 0.75rem; }
     .work-card-desc { font-size: 0.88rem; color: var(--mid); line-height: 1.7; font-weight: 300; }
-    .clients-row { display: flex; align-items: center; margin-top: 4rem; border-top: 1px solid var(--lightgray); border-bottom: 1px solid var(--lightgray); padding: 1.5rem 0; }
-    .clients-label { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mid); white-space: nowrap; padding-right: 2.5rem; border-right: 1px solid var(--lightgray); margin-right: 2.5rem; flex-shrink: 0; }
-    .clients-list { display: flex; gap: 3rem; align-items: center; flex-wrap: wrap; }
-    .client-name { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 500; color: var(--navy); opacity: 0.4; transition: opacity var(--ease); cursor: default; }
-    .client-name:hover { opacity: 0.9; }
 
     #research { background: var(--navy); }
     #research .section-title { color: var(--ivory); }
@@ -99,10 +95,6 @@
     .pub-meta { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.35rem; flex-wrap: wrap; }
     .pub-type { font-size: 0.62rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(248,249,250,0.3); font-weight: 500; }
     .pub-year { font-size: 0.68rem; color: var(--gold); font-weight: 500; letter-spacing: 0.08em; }
-    .pub-status { font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500; padding: 0.12rem 0.55rem; border-radius: 2px; }
-    .status-accepted { background: rgba(38,70,83,0.7); color: #7dd3c8; }
-    .status-review { background: rgba(201,162,39,0.13); color: var(--gold); }
-    .status-rr { background: rgba(201,162,39,0.08); color: rgba(201,162,39,0.8); }
     .pub-title { font-family: 'Cormorant Garamond', serif; font-size: 1.02rem; font-weight: 400; color: var(--ivory); line-height: 1.45; margin-bottom: 0.25rem; }
     .pub-authors { font-size: 0.78rem; color: rgba(248,249,250,0.4); font-weight: 300; font-style: italic; margin-bottom: 0.15rem; }
     .pub-journal { font-size: 0.78rem; color: rgba(248,249,250,0.3); font-weight: 300; }
@@ -116,18 +108,11 @@
     .contact-detail a { color: var(--navy); text-decoration: none; transition: color var(--ease); }
     .contact-detail a:hover { color: var(--teal); }
     .contact-icon { width: 2rem; height: 2rem; background: var(--lightgray); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-    .cv-btn { display: inline-flex; align-items: center; gap: 0.75rem; padding: 0.85rem 2rem; background: var(--navy); color: var(--ivory); font-size: 0.82rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: background var(--ease), transform var(--ease); margin-top: 2rem; }
+    .cv-btn { display: inline-flex; align-items: center; gap: 0.75rem; padding: 0.85rem 2rem; background: var(--navy); color: var(--ivory); font-size: 0.82rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: background var(--ease), transform var(--ease); }
     .cv-btn:hover { background: var(--teal); transform: translateY(-2px); }
-    .cv-btn svg { transition: transform var(--ease); }
-    .cv-btn:hover svg { transform: translateY(2px); }
-    .contact-form { display: flex; flex-direction: column; gap: 1.25rem; }
-    .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
-    .form-label { font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--mid); font-weight: 500; }
-    .form-input, .form-textarea { padding: 0.85rem 1rem; border: 1px solid var(--lightgray); background: var(--ivory); font-family: 'DM Sans', sans-serif; font-size: 0.9rem; color: var(--charcoal); outline: none; transition: border-color var(--ease); resize: none; }
-    .form-input:focus, .form-textarea:focus { border-color: var(--teal); }
-    .form-textarea { min-height: 7rem; }
-    .submit-btn { padding: 0.9rem 2.5rem; background: var(--teal); color: var(--ivory); border: none; font-family: 'DM Sans', sans-serif; font-size: 0.82rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; transition: background var(--ease), transform var(--ease); align-self: flex-start; }
-    .submit-btn:hover { background: var(--navy); transform: translateY(-2px); }
+    .contact-cta { display: flex; flex-direction: column; justify-content: center; }
+    .contact-cta p { font-size: 1.05rem; line-height: 1.9; color: var(--mid); font-weight: 300; margin-bottom: 2rem; }
+    .contact-cta .cv-btn { align-self: flex-start; }
 
     footer { background: var(--charcoal); padding: 2.5rem 5vw; display: flex; align-items: center; justify-content: space-between; }
     .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: rgba(248,249,250,0.45); }
@@ -146,8 +131,7 @@
       .about-left { position: static; }
       .work-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
-      .clients-row { flex-direction: column; align-items: flex-start; gap: 1rem; }
-      .clients-label { border-right: none; padding-right: 0; margin-right: 0; }
+      footer { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
     }
     @media (min-width: 901px) and (max-width: 1100px) { .work-grid { grid-template-columns: repeat(2, 1fr); } }
   </style>
@@ -281,10 +265,32 @@
     </div>
     <div class="pub-list">
       <div class="pub-item">
-        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-status status-accepted">Accepted</span></div>
-        <div class="pub-title">One size fits few: The evolution of EU's work-life balance agenda over three decades</div>
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2026</span></div>
+        <div class="pub-title">Organisational characteristics, culture and work-family boundaries: Implementing parenting-related leaves in a university context</div>
+        <div class="pub-authors">Uzunalioğlu, M., Twamley, K., Koslowski, A. &amp; O'Brien, M.</div>
+        <div class="pub-journal">Community, Work &amp; Family</div>
+        <a class="pub-doi" href="https://doi.org/10.1080/13668803.2026.2764330" target="_blank" rel="noopener">doi &#8594;</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2026</span></div>
+        <div class="pub-title">First-time fathers' parental leave take-up: New causal evidence on the interplay between policy, workplace and household</div>
+        <div class="pub-authors">Uzunalioğlu, M., Valentova, M. &amp; O'Brien, M.</div>
+        <div class="pub-journal">Social Policy &amp; Administration</div>
+        <a class="pub-doi" href="https://doi.org/10.1111/spol.70136" target="_blank" rel="noopener">doi &#8594;</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2026</span></div>
+        <div class="pub-title">Competing powers: An examination of the role of intra- and extra-household factors on fathers' leave take-up</div>
+        <div class="pub-authors">Uzunalioğlu, M., Valentova, M., O'Brien, M. &amp; Twamley, K.</div>
+        <div class="pub-journal">Social Science Research 141</div>
+        <a class="pub-doi" href="https://doi.org/10.1016/j.ssresearch.2026.103467" target="_blank" rel="noopener">doi &#8594;</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2026</span></div>
+        <div class="pub-title">One size fits few: The evolution of the European Union's work&#8211;life balance agenda over three decades</div>
         <div class="pub-authors">Dobrotić, I. &amp; Uzunalioğlu, M.</div>
         <div class="pub-journal">Social Politics</div>
+        <a class="pub-doi" href="https://doi.org/10.1093/sp/jxag013" target="_blank" rel="noopener">doi &#8594;</a>
       </div>
       <div class="pub-item">
         <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2026</span></div>
@@ -294,20 +300,10 @@
         <a class="pub-doi" href="https://doi.org/10.1080/13229400.2026.2626691" target="_blank" rel="noopener">doi &#8594;</a>
       </div>
       <div class="pub-item">
-        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-status status-review">Under review</span></div>
-        <div class="pub-title">Competing powers: An examination of the role of intra- and extra-household factors on fathers' leave take-up</div>
-        <div class="pub-authors">Uzunalioğlu, M., Valentova, M., O'Brien, M. &amp; Twamley, K.</div>
-      </div>
-      <div class="pub-item">
-        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-status status-review">Under review</span></div>
-        <div class="pub-title">First-time fathers' parental leave take-up: New causal evidence on the interplay between policy, workplace and household</div>
-        <div class="pub-authors">Uzunalioğlu, M., Valentova, M. &amp; O'Brien, M.</div>
-      </div>
-      <div class="pub-item">
-        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-status status-rr">Revise &amp; resubmit</span></div>
-        <div class="pub-title">Organisational characteristics, culture and work/family boundaries: Implementing parenting-related leaves in a university context</div>
-        <div class="pub-authors">Uzunalioğlu, M., Twamley, K., Koslowski, A. &amp; O'Brien, M.</div>
-        <div class="pub-journal">Community, Work and Family</div>
+        <div class="pub-meta"><span class="pub-type">Policy Report</span><span class="pub-year">Jan 2026</span></div>
+        <div class="pub-title">A review of the family-friendly policies in Jersey: The case of recent parenting-related leave policy reforms</div>
+        <div class="pub-authors">Uzunalioğlu, M.</div>
+        <div class="pub-journal">Health and Social Security Scrutiny Panel, Government of Jersey</div>
       </div>
       <div class="pub-item">
         <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2025</span></div>
@@ -317,22 +313,16 @@
         <a class="pub-doi" href="https://doi.org/10.1108/IJSSP-06-2025-0398" target="_blank" rel="noopener">doi &#8594;</a>
       </div>
       <div class="pub-item">
-        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2021</span></div>
-        <div class="pub-title">When does expanded eligibility translate into increased take-up? An examination of parental leave policy in Luxembourg</div>
-        <div class="pub-authors">Uzunalioğlu, M., Valentova, M., O'Brien, M. &amp; Genevois, A.-S.</div>
-        <div class="pub-journal">Social Inclusion 9</div>
-        <a class="pub-doi" href="https://doi.org/10.17645/si.v9i2.3787" target="_blank" rel="noopener">doi &#8594;</a>
-      </div>
-      <div class="pub-item">
         <div class="pub-meta"><span class="pub-type">Working Paper</span><span class="pub-year">2025</span></div>
         <div class="pub-title">The childcare gap and its consequences: A comparative European analysis</div>
         <div class="pub-authors">Uzunalioğlu, M.</div>
       </div>
       <div class="pub-item">
-        <div class="pub-meta"><span class="pub-type">Policy Report</span><span class="pub-year">Jan 2026</span></div>
-        <div class="pub-title">A review of the family-friendly policies in Jersey: The case of recent parenting-related leave policy reforms</div>
-        <div class="pub-authors">Uzunalioğlu, M.</div>
-        <div class="pub-journal">Health and Social Security Scrutiny Panel, Government of Jersey</div>
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2021</span></div>
+        <div class="pub-title">When does expanded eligibility translate into increased take-up? An examination of parental leave policy in Luxembourg</div>
+        <div class="pub-authors">Uzunalioğlu, M., Valentova, M., O'Brien, M. &amp; Genevois, A.-S.</div>
+        <div class="pub-journal">Social Inclusion 9</div>
+        <a class="pub-doi" href="https://doi.org/10.17645/si.v9i2.3787" target="_blank" rel="noopener">doi &#8594;</a>
       </div>
     </div>
   </div>
@@ -353,7 +343,7 @@
         <div class="pub-title">Family and social resilience</div>
         <div class="pub-authors">Bawati, A., Nieuwenhuis, R., Uzunalioğlu, M. &amp; Thaning, M.</div>
         <div class="pub-journal">Demographic Research 52</div>
-        <a class="pub-doi" href="https://www.jstor.org/stable/48822804" target="_blank" rel="noopener">doi &#8594;</a>
+        <a class="pub-doi" href="https://www.jstor.org/stable/48822804" target="_blank" rel="noopener">link &#8594;</a>
       </div>
       <div class="pub-item">
         <div class="pub-meta"><span class="pub-type">Book Chapter</span><span class="pub-year">2025</span></div>
@@ -382,16 +372,16 @@
     </div>
     <div class="pub-list">
       <div class="pub-item">
-        <div class="pub-meta"><span class="pub-type">Book Chapter</span><span class="pub-year">2022</span></div>
-        <div class="pub-title">Research Handbook on Leave Policy: Parenting and Social Inequalities in a Global Perspective</div>
-        <div class="pub-authors">O'Brien, M. &amp; Uzunalioğlu, M.</div>
-        <div class="pub-journal">Edward Elgar (eds Dobrotić, I., Blum, S. &amp; Koslowski, A.)</div>
-      </div>
-      <div class="pub-item">
         <div class="pub-meta"><span class="pub-type">Book Chapter</span><span class="pub-year">2024</span></div>
         <div class="pub-title">The Administration of the European Commission</div>
         <div class="pub-authors">Kassim, H., Connolly, S., Alayrac, P. &amp; Uzunalioğlu, M.</div>
         <div class="pub-journal">Handbook on European Union Public Administration (ed. Brandsma, G.) &#8212; Edward Elgar</div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Book Chapter</span><span class="pub-year">2022</span></div>
+        <div class="pub-title">Research Handbook on Leave Policy: Parenting and Social Inequalities in a Global Perspective</div>
+        <div class="pub-authors">O'Brien, M. &amp; Uzunalioğlu, M.</div>
+        <div class="pub-journal">Edward Elgar (eds Dobrotić, I., Blum, S. &amp; Koslowski, A.)</div>
       </div>
     </div>
   </div>
@@ -421,25 +411,23 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D3557" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
         </span>
         <a href="https://www.linkedin.com/in/merve-uzunalioglu-phd-83331953/" target="_blank" rel="noopener">LinkedIn</a>
-        <div class="contact-detail">
-  <span class="contact-icon">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D3557" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-  </span>
-  <a href="https://calendly.com/merveuzunali/30min" target="_blank" rel="noopener">Schedule a meeting</a>
-</div>
+      </div>
+      <div class="contact-detail">
+        <span class="contact-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D3557" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </span>
+        <a href="https://calendly.com/merveuzunali/30min" target="_blank" rel="noopener">Schedule a meeting</a>
       </div>
     </div>
- <div class="contact-form reveal" style="display:flex; flex-direction:column; justify-content:center; height:100%;">
-  <p style="font-size:1.05rem; line-height:1.9; color:#6B7280; font-weight:300; margin-bottom:2rem;">The best way to reach me is directly by email. I aim to respond within 48 hours.</p>
-  <a href="mailto:merveuzunali@gmail.com" class="cv-btn" style="align-self:flex-start;">
-    Send me an email
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-  </a>
-</div>
+    <div class="contact-cta reveal">
+      <p>The best way to reach me is directly by email. I aim to respond within 48 hours.</p>
+      <a href="mailto:merveuzunali@gmail.com" class="cv-btn">
+        Send me an email
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      </a>
+    </div>
   </div>
 </section>
-
-<footer>
 
 <footer>
   <span class="footer-logo">Dr. Merve Uzunalioğlu</span>
