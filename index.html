@@ -239,6 +239,17 @@
       .divider { margin-bottom: 2rem; }
       .nav-links { gap: .5rem .85rem; }
     }
+
+    /* Section contrast: alternate light / navy / light so each block reads as its own */
+    #projects { background: var(--navy); }
+    #projects .section-title { color: var(--ivory); }
+    #projects .section-title em { color: #e1c67b; }
+    #projects .section-label { color: #e1c67b; }
+    #projects .divider { background: rgba(201,162,39,0.5); }
+    #projects .section-intro { color: #c7d2df; }
+    #projects .project-card { box-shadow: 0 8px 28px rgba(0,0,0,.18); }
+    #about { background: var(--lightgray); }
+    #about .tag { background: white; }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
       .hero-eyebrow, .hero-name, .hero-tagline, .hero-credentials, .js .reveal { opacity: 1; transform: none; }
