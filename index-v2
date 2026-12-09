@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dr. Merve Uzunalioğlu | Social Policy, Strategy &amp; Evaluation</title>
+  <meta name="description" content="Independent social policy consultant in London, providing strategic advisory, evaluation, applied research and policy dialogue for international organisations, governments and foundations.">
+  <link rel="canonical" href="https://merveuzunalioglu.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dr. Merve Uzunalioğlu | Social Policy, Strategy &amp; Evaluation">
+  <meta property="og:description" content="Evidence-informed advice, evaluation and applied research for better social policy and stronger institutions.">
+  <meta property="og:url" content="https://merveuzunalioglu.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="author" content="Merve Uzunalioğlu">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YBCDT87Y4L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-YBCDT87Y4L');
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #1D3557; --charcoal: #2E2E2E; --teal: #264653;
+      --gold: #C9A227; --ivory: #F8F9FA; --lightgray: #E9ECEF;
+      --mid: #6B7280; --ease: 0.4s cubic-bezier(0.4,0,0.2,1);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--ivory); color: var(--charcoal); overflow-x: hidden; }
+
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 5vw; background: rgba(248,249,250,0.93); backdrop-filter: blur(12px); border-bottom: 1px solid transparent; transition: border-color var(--ease), box-shadow var(--ease); }
+    nav.scrolled { border-color: var(--lightgray); box-shadow: 0 2px 24px rgba(29,53,87,0.06); }
+    .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 500; color: var(--navy); text-decoration: none; letter-spacing: 0.02em; }
+    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+    .nav-links a { font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--charcoal); text-decoration: none; opacity: 0.6; transition: opacity var(--ease), color var(--ease); }
+    .nav-links a:hover { opacity: 1; color: var(--navy); }
+
+    #hero { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem; padding: 0 5vw; position: relative; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; z-index: 0; background: radial-gradient(ellipse 60% 80% at 75% 50%, rgba(38,70,83,0.07) 0%, transparent 60%), radial-gradient(ellipse 40% 50% at 90% 10%, rgba(201,162,39,0.06) 0%, transparent 55%); }
+    .hero-line { position: absolute; left: 50%; top: 15%; bottom: 15%; width: 1px; background: var(--lightgray); opacity: 0.8; }
+    .hero-text { position: relative; z-index: 1; }
+    .hero-eyebrow { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 1.5rem; opacity: 0; animation: fadeUp 0.8s 0.2s forwards; }
+    .hero-name { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 6vw, 5.5rem); font-weight: 300; color: var(--navy); line-height: 1.05; margin-bottom: 1.5rem; opacity: 0; animation: fadeUp 0.8s 0.35s forwards; }
+    .hero-name em { font-style: italic; color: var(--teal); }
+    .hero-tagline { font-size: 1.05rem; font-weight: 300; color: var(--mid); line-height: 1.75; max-width: 38ch; margin-bottom: 2.5rem; opacity: 0; animation: fadeUp 0.8s 0.5s forwards; }
+    .hero-cta { display: inline-flex; align-items: center; gap: 0.75rem; padding: 0.85rem 2rem; background: var(--navy); color: var(--ivory); font-size: 0.82rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: background var(--ease), transform var(--ease); opacity: 0; animation: fadeUp 0.8s 0.65s forwards; }
+    .hero-cta:hover { background: var(--teal); transform: translateY(-2px); }
+    .hero-cta svg { transition: transform var(--ease); }
+    .hero-cta:hover svg { transform: translateX(4px); }
+    .hero-credentials { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 1.5rem; opacity: 0; animation: fadeIn 1s 0.8s forwards; }
+    .credential-item { padding: 1.25rem 1.5rem; border-left: 2px solid var(--lightgray); transition: border-color var(--ease); }
+    .credential-item:hover { border-color: var(--gold); }
+    .credential-org { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 500; color: var(--navy); margin-bottom: 0.2rem; }
+    .credential-role { font-size: 0.82rem; color: var(--mid); font-weight: 300; }
+
+    section { padding: 7rem 5vw; }
+    .section-label { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 1rem; }
+    .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.2rem, 4vw, 3.5rem); font-weight: 300; color: var(--navy); line-height: 1.15; margin-bottom: 2rem; }
+    .section-title em { font-style: italic; color: var(--teal); }
+    .divider { width: 3rem; height: 1px; background: var(--gold); margin-bottom: 3rem; }
+
+    #about { background: white; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 6rem; align-items: start; }
+    .about-left { position: sticky; top: 7rem; }
+    .about-text p { font-size: 1.05rem; line-height: 1.9; color: var(--charcoal); font-weight: 300; margin-bottom: 1.5rem; }
+    .about-text p:first-child { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 400; line-height: 1.6; color: var(--teal); }
+    .expertise-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 2rem; }
+    .tag { padding: 0.4rem 1rem; border: 1px solid var(--lightgray); font-size: 0.78rem; color: var(--navy); letter-spacing: 0.05em; transition: border-color var(--ease), background var(--ease); cursor: default; }
+    .tag:hover { border-color: var(--gold); background: rgba(201,162,39,0.04); }
+
+    #work { background: var(--ivory); }
+    .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 1rem; }
+    .work-card { background: white; padding: 2.5rem 2rem; transition: box-shadow var(--ease), transform var(--ease); position: relative; overflow: hidden; }
+    .work-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform var(--ease); }
+    .work-card:hover { box-shadow: 0 8px 32px rgba(29,53,87,0.08); transform: translateY(-3px); }
+    .work-card:hover::before { transform: scaleX(1); }
+    .work-card-num { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; font-weight: 300; color: var(--lightgray); margin-bottom: 1rem; line-height: 1; }
+    .work-card-title { font-size: 1rem; font-weight: 500; color: var(--navy); margin-bottom: 0.75rem; }
+    .work-card-desc { font-size: 0.88rem; color: var(--mid); line-height: 1.7; font-weight: 300; }
+
+    #research { background: var(--navy); }
+    #research .section-title { color: var(--ivory); }
+    #research .divider { background: rgba(201,162,39,0.4); }
+
+    .pub-cluster { margin-bottom: 4rem; }
+    .cluster-header { display: flex; align-items: center; gap: 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .cluster-icon { width: 2.4rem; height: 2.4rem; border: 1px solid rgba(201,162,39,0.4); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--gold); flex-shrink: 0; }
+    .cluster-label { font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.2rem; font-weight: 500; }
+    .cluster-title { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 400; color: var(--ivory); }
+    .pub-list { display: flex; flex-direction: column; }
+    .pub-item { padding: 1.1rem 0; border-bottom: 1px solid rgba(255,255,255,0.05); transition: padding-left var(--ease); }
+    .pub-item:last-child { border-bottom: none; }
+    .pub-item:hover { padding-left: 0.75rem; }
+    .pub-meta { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.35rem; flex-wrap: wrap; }
+    .pub-type { font-size: 0.62rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(248,249,250,0.3); font-weight: 500; }
+    .pub-year { font-size: 0.68rem; color: var(--gold); font-weight: 500; letter-spacing: 0.08em; }
+    .pub-title { font-family: 'Cormorant Garamond', serif; font-size: 1.02rem; font-weight: 400; color: var(--ivory); line-height: 1.45; margin-bottom: 0.25rem; }
+    .pub-authors { font-size: 0.78rem; color: rgba(248,249,250,0.4); font-weight: 300; font-style: italic; margin-bottom: 0.15rem; }
+    .pub-journal { font-size: 0.78rem; color: rgba(248,249,250,0.3); font-weight: 300; }
+    .pub-doi { display: inline-block; margin-top: 0.3rem; font-size: 0.68rem; color: var(--gold); text-decoration: none; letter-spacing: 0.08em; opacity: 0.65; transition: opacity var(--ease); }
+    .pub-doi:hover { opacity: 1; }
+
+    #contact { background: white; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start; }
+    .contact-intro { font-size: 1.05rem; line-height: 1.9; color: var(--mid); font-weight: 300; margin-bottom: 2.5rem; }
+    .contact-detail { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; font-size: 0.9rem; color: var(--navy); }
+    .contact-detail a { color: var(--navy); text-decoration: none; transition: color var(--ease); }
+    .contact-detail a:hover { color: var(--teal); }
+    .contact-icon { width: 2rem; height: 2rem; background: var(--lightgray); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .cv-btn { display: inline-flex; align-items: center; gap: 0.75rem; padding: 0.85rem 2rem; background: var(--navy); color: var(--ivory); font-size: 0.82rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: background var(--ease), transform var(--ease); }
+    .cv-btn:hover { background: var(--teal); transform: translateY(-2px); }
+    .contact-cta { display: flex; flex-direction: column; justify-content: center; }
+    .contact-cta p { font-size: 1.05rem; line-height: 1.9; color: var(--mid); font-weight: 300; margin-bottom: 2rem; }
+    .contact-cta .cv-btn { align-self: flex-start; }
+
+    footer { background: var(--charcoal); padding: 2.5rem 5vw; display: flex; align-items: center; justify-content: space-between; }
+    .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: rgba(248,249,250,0.45); }
+    .footer-note { font-size: 0.75rem; color: rgba(248,249,250,0.25); letter-spacing: 0.06em; }
+
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+    @media (max-width: 900px) {
+      #hero { grid-template-columns: 1fr; padding-top: 8rem; padding-bottom: 5rem; }
+      .hero-line { display: none; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .about-left { position: static; }
+      .work-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      footer { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+    }
+    @media (min-width: 901px) and (max-width: 1100px) { .work-grid { grid-template-columns: repeat(2, 1fr); } }
+  
+    /* Client-facing portfolio and responsive improvements */
+    :root { --gold-text: #826817; --mid: #56616e; }
+    html { scroll-padding-top: 6rem; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--gold-text); outline-offset: 5px; }
+    .skip-link { position: fixed; top: 0; left: 1rem; z-index: 200; transform: translateY(-120%); background: var(--navy); color: white; padding: .75rem 1rem; }
+    .skip-link:focus { transform: translateY(0); }
+    .nav-links { gap: clamp(1rem, 2.5vw, 2.4rem); }
+    .nav-links a { opacity: .85; }
+    .nav-links .nav-contact { color: var(--navy); font-weight: 500; }
+    #hero { min-height: 76vh; min-height: 76svh; padding-top: 8rem; padding-bottom: 5rem; gap: 5vw; grid-template-columns: 1.15fr .85fr; }
+    .hero-line { left: 57%; }
+    .hero-eyebrow, .section-label { color: var(--gold-text); }
+    .hero-name { font-size: clamp(3.1rem, 5.7vw, 5.5rem); margin-bottom: 1rem; }
+    .hero-position { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--teal); font-size: clamp(1.55rem, 2.6vw, 2.3rem); line-height: 1.2; font-weight: 400; margin-bottom: 1.15rem; }
+    .hero-tagline { max-width: 52ch; margin-bottom: 1.6rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+    .hero-cta { opacity: 1; animation: none; justify-content: center; }
+    .secondary-cta { background: transparent; color: var(--navy); border: 1px solid var(--navy); }
+    .secondary-cta:hover { color: white; }
+    .hero-location { font-size: .78rem; color: var(--mid); margin-top: 1.25rem; letter-spacing: .035em; }
+    .hero-credentials { gap: .5rem; padding-left: 1.1rem; }
+    .credential-item { padding: 1rem 1.4rem; }
+    .credential-org { font-size: 1.4rem; }
+    .credential-role { font-size: .9rem; line-height: 1.55; }
+    .credibility { background: white; padding: 2.1rem 5vw 2.4rem; border-block: 1px solid var(--lightgray); }
+    .credibility .section-label { margin-bottom: 1.2rem; }
+    .institution-list { display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center; list-style: none; }
+    .institution-list li { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--navy); font-size: clamp(1.15rem, 1.8vw, 1.45rem); font-weight: 500; }
+    .institution-note { color: var(--mid); font-size: .77rem; line-height: 1.5; margin-top: 1rem; }
+    section { padding: 5.5rem 5vw; }
+    .section-intro { color: var(--mid); font-size: 1.02rem; line-height: 1.8; max-width: 74ch; margin: -1rem 0 2.5rem; }
+    #projects { background: var(--ivory); }
+    .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .project-card { background: white; padding: 2rem; border-top: 2px solid var(--gold); display: flex; flex-direction: column; min-width: 0; box-shadow: 0 3px 16px rgba(29,53,87,.035); }
+    .project-org { color: var(--gold-text); font-size: .68rem; letter-spacing: .11em; text-transform: uppercase; font-weight: 500; line-height: 1.5; margin-bottom: .75rem; }
+    .project-title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.75rem; font-weight: 500; line-height: 1.15; color: var(--navy); margin-bottom: .9rem; }
+    .project-role { color: var(--teal); font-size: .82rem; font-weight: 500; line-height: 1.5; margin-bottom: .85rem; }
+    .project-desc { color: var(--mid); font-size: .92rem; line-height: 1.7; margin-bottom: 1rem; }
+    .project-output { font-size: .83rem; line-height: 1.6; color: var(--charcoal); margin-bottom: 1.2rem; }
+    .project-output strong { color: var(--navy); font-weight: 500; }
+    .project-link { color: var(--navy); font-size: .82rem; font-weight: 500; margin-top: auto; text-underline-offset: .25em; align-self: flex-start; }
+    .project-status { color: var(--mid); font-size: .78rem; margin-top: auto; }
+    #work { background: white; }
+    .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .work-card { background: var(--ivory); padding: 2rem; }
+    .work-card-num { color: #8a99aa; }
+    .work-card-title { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.65rem; font-weight: 500; }
+    .work-card-desc { font-size: .95rem; }
+    .service-examples { color: var(--navy); font-size: .82rem; line-height: 1.65; margin-top: 1rem; }
+    .themes { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--lightgray); }
+    .themes h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.85rem; font-weight: 500; color: var(--navy); margin-bottom: 1rem; }
+    .theme-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1.5rem; }
+    .theme-grid h4 { font-size: .95rem; font-weight: 500; color: var(--navy); margin-bottom: .4rem; }
+    .theme-grid p { font-size: .87rem; line-height: 1.65; color: var(--mid); }
+    #about { background: var(--ivory); }
+    .about-grid { gap: 5vw; }
+    .about-text p { font-size: 1rem; }
+    .about-text p:first-child { font-size: 1.5rem; }
+    .tag { background: white; }
+    .profile-link { display: inline-block; color: var(--navy); font-weight: 500; font-size: .85rem; margin-top: 1rem; text-underline-offset: .25em; }
+    #research .section-title em { color: #e1c67b; }
+    #research .section-label { color: #e1c67b; }
+    #research .section-intro { color: #c7d2df; }
+    .pub-authors, .pub-journal, .pub-type { color: #c7d2df; }
+    .pub-doi { opacity: 1; color: #e1c67b; }
+    .publication-archive { border-top: 1px solid rgba(255,255,255,.25); }
+    .publication-archive > summary { padding: 1.3rem 0; cursor: pointer; color: var(--ivory); font-size: .95rem; font-weight: 500; }
+    .publication-archive .pub-cluster { margin-top: 1.5rem; margin-bottom: 2.5rem; }
+    .publication-archive .pub-cluster:last-child { margin-bottom: 0; }
+    .contact-cta { padding: 2rem; background: var(--ivory); border-top: 2px solid var(--gold); }
+    .contact-cta h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.9rem; color: var(--navy); font-weight: 500; margin-bottom: .8rem; }
+    .contact-cta p { font-size: .95rem; margin-bottom: 1.2rem; }
+    .contact-detail a { overflow-wrap: anywhere; }
+    .footer-logo, .footer-note { color: #e0e3e6; }
+    .reveal { opacity: 1; transform: none; }
+    .js .reveal { opacity: 0; transform: translateY(15px); }
+    .js .reveal.visible { opacity: 1; transform: none; }
+    @media (max-width: 1100px) { .project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .theme-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+    @media (max-width: 900px) {
+      nav { flex-wrap: wrap; gap: .65rem; padding: .85rem 5vw; }
+      .nav-links { display: flex; width: 100%; gap: .8rem 1.3rem; flex-wrap: wrap; }
+      .nav-links a { font-size: .7rem; letter-spacing: .055em; }
+      html { scroll-padding-top: 7.5rem; }
+      #hero { grid-template-columns: 1fr; padding-top: 9rem; padding-bottom: 3.5rem; min-height: auto; gap: 2rem; }
+      .hero-credentials { padding-left: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+      section { padding: 4rem 5vw; }
+      .about-grid, .contact-grid { gap: 2.5rem; }
+    }
+    @media (max-width: 580px) {
+      .project-grid, .work-grid, .theme-grid, .hero-credentials { grid-template-columns: 1fr; }
+      .project-card, .work-card, .contact-cta { padding: 1.5rem; }
+      .hero-name { font-size: clamp(2.7rem, 11vw, 3.5rem); }
+      .hero-actions a { width: 100%; }
+      .institution-list { gap: .65rem 1.3rem; }
+      .section-title { margin-bottom: 1.5rem; }
+      .divider { margin-bottom: 2rem; }
+      .nav-links { gap: .5rem .85rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+      .hero-eyebrow, .hero-name, .hero-tagline, .hero-credentials, .js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav id="navbar" aria-label="Main navigation">
+  <a href="#hero" class="nav-logo">Dr. Merve Uzunalioğlu</a>
+  <ul class="nav-links">
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#work">Expertise</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#research">Publications</a></li>
+    <li><a href="#contact" class="nav-contact">Contact</a></li>
+  </ul>
+</nav>
+<main id="main">
+<section id="hero" aria-labelledby="hero-heading">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-line" aria-hidden="true"></div>
+  <div class="hero-text">
+    <p class="hero-eyebrow">Independent consultant · International advisory</p>
+    <h1 class="hero-name" id="hero-heading">Dr. Merve<br><em>Uzunalioğlu</em></h1>
+    <p class="hero-position">Social Policy, Strategy &amp; Evaluation</p>
+    <p class="hero-tagline">I help organisations understand complex social challenges, design effective policy responses and use evidence to improve programmes, institutions and people's lives.</p>
+    <div class="hero-actions">
+      <a href="#projects" class="hero-cta">Explore my work <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      <a href="#contact" class="hero-cta secondary-cta">Discuss a project</a>
+    </div>
+    <p class="hero-location">Based in London · Working internationally</p>
+  </div>
+  <div class="hero-credentials">
+    <div class="credential-item"><div class="credential-org">10+ years of international experience</div><p class="credential-role">Research, evaluation, policy advice and programme development</p></div>
+    <div class="credential-item"><div class="credential-org">Across sectors and institutions</div><p class="credential-role">Multilateral organisations, public institutions, research consortia and consultancy teams</p></div>
+    <div class="credential-item"><div class="credential-org">Evidence into action</div><p class="credential-role">Analytical rigour, strategic insight and stakeholder engagement</p></div>
+  </div>
+</section>
+<section class="credibility" aria-label="Selected institutional experience">
+  <p class="section-label">Selected institutional experience</p>
+  <ul class="institution-list"><li>UNICEF</li><li>World Bank</li><li>WFP</li><li>States Assembly of Jersey</li><li>EIGE</li><li>University of Oxford</li></ul>
+  <p class="institution-note">Experience includes direct commissions, collaborative assignments and institutional research roles.</p>
+</section>
+<section id="projects" aria-labelledby="projects-heading">
+  <div class="reveal">
+    <p class="section-label">Selected engagements</p>
+    <h2 class="section-title" id="projects-heading">Evidence in <em>practice</em></h2>
+    <div class="divider"></div>
+    <p class="section-intro">A selection of assignments spanning institutional strategy, policy reform, comparative analysis and stakeholder engagement. Each reflects a different way of bringing evidence into decision-making.</p>
+  </div>
+  <div class="project-grid">
+    <article class="project-card reveal">
+      <p class="project-org">UNICEF Moldova · Direct consultancy</p>
+      <h3 class="project-title">Strengthening social protection for children and families</h3>
+      <p class="project-role">Independent consultant</p>
+      <p class="project-desc">Developing evidence-informed policy recommendations across child poverty, social assistance, social services, refugee inclusion and the continuum of care for families.</p>
+      <p class="project-output"><strong>Output:</strong> A commissioned series of eight policy briefs to support policy dialogue and reform.</p>
+      <p class="project-status">Commissioned assignment · 2026</p>
+    </article>
+    <article class="project-card reveal">
+      <p class="project-org">UNICEF Headquarters · Via Development Analytics</p>
+      <h3 class="project-title">Taking stock of the global care and support agenda</h3>
+      <p class="project-role">Consultant within the project team</p>
+      <p class="project-desc">Contributing to an institutional stocktake of UNICEF’s work on care, support and family-friendly policies across country contexts, examining how commitments translate into programming.</p>
+      <p class="project-output"><strong>Output:</strong> Global portfolio review and evidence to inform institutional priorities.</p>
+      <a class="project-link" href="https://www.developmentanalytics.org/_files/ugd/b70f3f_4418eb8f91304c20931ccac46636f97f.pdf" target="_blank" rel="noopener">Read the global stocktake report &#8599;</a>
+    </article>
+    <article class="project-card reveal">
+      <p class="project-org">States Assembly of Jersey · Independent advisory</p>
+      <h3 class="project-title">Reviewing family-friendly employment legislation</h3>
+      <p class="project-role">Expert adviser to the scrutiny review</p>
+      <p class="project-desc">Providing comparative policy expertise on parenting-related leave reforms and their implications for families and employers, supporting legislative scrutiny.</p>
+      <p class="project-output"><strong>Output:</strong> Expert background report; contribution acknowledged in the States Assembly on 24 February 2026.</p>
+      <a class="project-link" href="https://www.statesassembly.je/publications/hansard/2026/official-report-24th-february-2026" target="_blank" rel="noopener">Read the official acknowledgement &#8599;</a>
+    </article>
+    <article class="project-card reveal">
+      <p class="project-org">UNICEF MENA · Via Development Analytics</p>
+      <h3 class="project-title">Care and support across the Middle East and North Africa</h3>
+      <p class="project-role">Consultant within the project team</p>
+      <p class="project-desc">Contributing to a regional stocktake of care and support initiatives, including family-friendly policies, to understand the regional landscape and inform future work.</p>
+      <p class="project-output"><strong>Output:</strong> Regional evidence synthesis and strategic learning.</p>
+      <a class="project-link" href="https://www.developmentanalytics.org/gender-and-womens-empowerment" target="_blank" rel="noopener">Explore the regional study &#8599;</a>
+    </article>
+    <article class="project-card reveal">
+      <p class="project-org">University of Oxford · Horizon Europe / rEUsilience</p>
+      <h3 class="project-title">Bringing evidence into European policy dialogue</h3>
+      <p class="project-desc">Connecting comparative social policy research with the perspectives of civil society, policy actors and social partners to examine feasible reforms for families.</p>
+      <p class="project-output"><strong>Outputs:</strong> Research articles, reports and collaborative policy recommendations, including outputs from the Policy Lab.</p>
+      <a class="project-link" href="https://reusilience.eu/policy-lab" target="_blank" rel="noopener">Explore the Policy Lab &#8599;</a>
+    </article>
+    <article class="project-card reveal">
+      <p class="project-org">European Institute for Gender Equality · Research collaboration</p>
+      <h3 class="project-title">Who can access parental leave in Europe?</h3>
+      <p class="project-role">Co-author of commissioned research</p>
+      <p class="project-desc">Examining eligibility rules and inequalities in access to parental leave across EU Member States, highlighting the implications of employment-related conditions.</p>
+      <p class="project-output"><strong>Output:</strong> Published comparative report on parental leave eligibility.</p>
+      <a class="project-link" href="https://eige.europa.eu/publications-resources/publications/eligibility-parental-leave-eu-member-states" target="_blank" rel="noopener">Read the published report &#8599;</a>
+    </article>
+  </div>
+</section>
+<section id="work" aria-labelledby="work-heading">
+  <div class="reveal">
+    <p class="section-label">Expertise</p>
+    <h2 class="section-title" id="work-heading">How I can <em>help</em></h2>
+    <div class="divider"></div>
+    <p class="section-intro">I support organisations at the intersection of evidence, strategy and delivery, from defining a policy question to developing recommendations and strengthening institutional learning.</p>
+  </div>
+  <div class="work-grid">
+    <article class="work-card reveal">
+      <div class="work-card-num" aria-hidden="true">01</div>
+      <h3 class="work-card-title">Policy &amp; strategic advisory</h3>
+      <p class="work-card-desc">Identifying policy and implementation gaps, assessing reform options and turning complex evidence into practical advice for institutional decision-making.</p>
+      <p class="service-examples">Policy reviews · Strategic assessments · Reform recommendations · Technical assistance</p>
+    </article>
+    <article class="work-card reveal">
+      <div class="work-card-num" aria-hidden="true">02</div>
+      <h3 class="work-card-title">Evaluation &amp; organisational learning</h3>
+      <p class="work-card-desc">Helping organisations assess programme performance, understand what works for whom and use findings to improve future strategy and delivery.</p>
+      <p class="service-examples">Programme evaluation · Portfolio stocktakes · Theories of change · MEL frameworks</p>
+    </article>
+    <article class="work-card reveal">
+      <div class="work-card-num" aria-hidden="true">03</div>
+      <h3 class="work-card-title">Applied research &amp; analytics</h3>
+      <p class="work-card-desc">Producing robust, decision-relevant evidence through comparative policy analysis, quantitative research and qualitative inquiry.</p>
+      <p class="service-examples">Evidence synthesis · Inequality analysis · Mixed-methods studies · Needs assessments</p>
+    </article>
+    <article class="work-card reveal">
+      <div class="work-card-num" aria-hidden="true">04</div>
+      <h3 class="work-card-title">Policy dialogue &amp; capacity strengthening</h3>
+      <p class="work-card-desc">Bringing researchers, decision-makers and practitioners together to examine evidence, develop shared priorities and strengthen institutional capabilities.</p>
+      <p class="service-examples">Stakeholder consultations · Policy Lab · Expert workshops · Technical training</p>
+    </article>
+  </div>
+  <div class="themes reveal">
+    <h3>Thematic expertise</h3>
+    <div class="theme-grid">
+      <div><h4>Social protection &amp; human development</h4><p>Poverty, social assistance, vulnerability and access to public services.</p></div>
+      <div><h4>Gender equality &amp; the care economy</h4><p>Unpaid care, gender norms, economic participation and structural inequalities.</p></div>
+      <div><h4>Employment &amp; family policy</h4><p>Labour markets, parental leave, childcare and family-friendly workplaces.</p></div>
+      <div><h4>Social inclusion &amp; well-being</h4><p>Life transitions, family resilience and unequal access to opportunities and resources.</p></div>
+    </div>
+  </div>
+</section>
+<section id="about" aria-labelledby="about-heading">
+  <div class="about-grid">
+    <div class="about-left reveal">
+      <p class="section-label">About</p>
+      <h2 class="section-title" id="about-heading">Rigorous thinking,<br><em>human focus</em></h2>
+      <div class="divider"></div>
+      <div class="expertise-tags">
+        <span class="tag">Comparative policy analysis</span><span class="tag">Mixed methods</span><span class="tag">Policy evaluation</span><span class="tag">Stakeholder engagement</span><span class="tag">Institutional learning</span>
+      </div>
+      <a href="https://www.spi.ox.ac.uk/people/dr-merve-uzunalioglu" class="profile-link" target="_blank" rel="noopener">University of Oxford profile &#8599;</a>
+    </div>
+    <div class="about-text reveal">
+      <p>My work is driven by a fundamental question: how can policies, programmes and institutions better respond to people's needs, reduce inequalities and create lasting social value?</p>
+      <p>I am an independent consultant with over a decade of international experience at the intersection of research, policy and practice. My expertise spans social protection, gender equality, the care economy and family policy, with a particular interest in how institutional arrangements shape people's opportunities, choices and well-being.</p>
+      <p>What distinguishes my approach is that it connects different levels of analysis, from individual experiences and household dynamics to workplace practices, institutional structures and policy design. My research on fathers' parental leave, for example, shows how household bargaining, workplace context and national policy interact. I combine quantitative and qualitative research, comparative policy analysis and stakeholder engagement to unpack complex challenges and translate evidence into practical, context-sensitive solutions.</p>
+      <p>My experience includes global and regional strategic reviews, policy reform, programme evaluation, legislative scrutiny and multi-stakeholder policy dialogue, for institutions including UNICEF, the World Bank, WFP, EIGE and AFD. I have also worked on research and policy engagement at the University of Oxford, and completed my PhD in Social Sciences at University College London.</p>
+      <p>I value curiosity, constructive dialogue and collaborative problem-solving. Based in London and working internationally, I partner with organisations and multidisciplinary teams that share a commitment to rigorous evidence and practical change.</p>
+    </div>
+  </div>
+</section>
+<section id="research" aria-labelledby="research-heading">
+  <div class="reveal">
+    <p class="section-label">Publications</p>
+    <h2 class="section-title" id="research-heading">Research that informs <em>policy</em></h2>
+    <div class="divider"></div>
+    <p class="section-intro">My published work spans comparative social policy, family resilience, gender equality and the relationship between policy design and people's lived experiences.</p>
+  </div>
+  <details class="publication-archive" id="publication-list">
+    <summary>Explore publications by theme</summary>
+  <div class="pub-cluster">
+    <div class="cluster-header">
+      <span class="cluster-icon">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+      </span>
+      <div>
+        <div class="cluster-label">Theme 01</div>
+        <div class="cluster-title">Work-Life Reconciliation &amp; Family Policy</div>
+      </div>
+    </div>
+    <div class="pub-list">
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2026</span></div>
+        <div class="pub-title">Organisational characteristics, culture and work-family boundaries: Implementing parenting-related leaves in a university context</div>
+        <div class="pub-authors">Uzunalioğlu, M., Twamley, K., Koslowski, A. &amp; O'Brien, M.</div>
+        <div class="pub-journal">Community, Work &amp; Family</div>
+        <a class="pub-doi" href="https://doi.org/10.1080/13668803.2026.2764330" target="_blank" rel="noopener">doi &#8594;</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2026</span></div>
+        <div class="pub-title">First-time fathers' parental leave take-up: New causal evidence on the interplay between policy, workplace and household</div>
+        <div class="pub-authors">Uzunalioğlu, M., Valentova, M. &amp; O'Brien, M.</div>
+        <div class="pub-journal">Social Policy &amp; Administration</div>
+        <a class="pub-doi" href="https://doi.org/10.1111/spol.70136" target="_blank" rel="noopener">doi &#8594;</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2026</span></div>
+        <div class="pub-title">Competing powers: An examination of the role of intra- and extra-household factors on fathers' leave take-up</div>
+        <div class="pub-authors">Uzunalioğlu, M., Valentova, M., O'Brien, M. &amp; Twamley, K.</div>
+        <div class="pub-journal">Social Science Research 141</div>
+        <a class="pub-doi" href="https://doi.org/10.1016/j.ssresearch.2026.103467" target="_blank" rel="noopener">doi &#8594;</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2026</span></div>
+        <div class="pub-title">One size fits few: The evolution of the European Union's work&#8211;life balance agenda over three decades</div>
+        <div class="pub-authors">Dobrotić, I. &amp; Uzunalioğlu, M.</div>
+        <div class="pub-journal">Social Politics</div>
+        <a class="pub-doi" href="https://doi.org/10.1093/sp/jxag013" target="_blank" rel="noopener">doi &#8594;</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2026</span></div>
+        <div class="pub-title">The childcare gap in Europe: Probing policy constructions of work-life balance and parental agency</div>
+        <div class="pub-authors">Daly, M. &amp; Uzunalioğlu, M.</div>
+        <div class="pub-journal">Journal of Family Studies</div>
+        <a class="pub-doi" href="https://doi.org/10.1080/13229400.2026.2626691" target="_blank" rel="noopener">doi &#8594;</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Policy Report</span><span class="pub-year">Jan 2026</span></div>
+        <div class="pub-title">A review of the family-friendly policies in Jersey: The case of recent parenting-related leave policy reforms</div>
+        <div class="pub-authors">Uzunalioğlu, M.</div>
+        <div class="pub-journal">Health and Social Security Scrutiny Panel, Government of Jersey</div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2025</span></div>
+        <div class="pub-title">(How) Does fathers' uptake of leave equalise the gendered division of childcare and housework? A review and reflection</div>
+        <div class="pub-authors">Lee, Y. &amp; Uzunalioğlu, M.</div>
+        <div class="pub-journal">International Journal of Sociology and Social Policy</div>
+        <a class="pub-doi" href="https://doi.org/10.1108/IJSSP-06-2025-0398" target="_blank" rel="noopener">doi &#8594;</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Working Paper</span><span class="pub-year">2025</span></div>
+        <div class="pub-title">The childcare gap and its consequences: A comparative European analysis</div>
+        <div class="pub-authors">Uzunalioğlu, M.</div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2021</span></div>
+        <div class="pub-title">When does expanded eligibility translate into increased take-up? An examination of parental leave policy in Luxembourg</div>
+        <div class="pub-authors">Uzunalioğlu, M., Valentova, M., O'Brien, M. &amp; Genevois, A.-S.</div>
+        <div class="pub-journal">Social Inclusion 9</div>
+        <a class="pub-doi" href="https://doi.org/10.17645/si.v9i2.3787" target="_blank" rel="noopener">doi &#8594;</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-cluster">
+    <div class="cluster-header">
+      <span class="cluster-icon">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </span>
+      <div>
+        <div class="cluster-label">Theme 02</div>
+        <div class="cluster-title">Family Resilience &amp; Social Inequality</div>
+      </div>
+    </div>
+    <div class="pub-list">
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-year">2025</span></div>
+        <div class="pub-title">Family and social resilience</div>
+        <div class="pub-authors">Bawati, A., Nieuwenhuis, R., Uzunalioğlu, M. &amp; Thaning, M.</div>
+        <div class="pub-journal">Demographic Research 52</div>
+        <a class="pub-doi" href="https://www.jstor.org/stable/48822804" target="_blank" rel="noopener">link &#8594;</a>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Book Chapter</span><span class="pub-year">2025</span></div>
+        <div class="pub-title">Families Striving for Resilience in Croatia</div>
+        <div class="pub-authors">Dobrotić, I., Iveković-Martinis, A. &amp; Uzunalioğlu, M.</div>
+        <div class="pub-journal">Families, Welfare States and Resilience (ed. Daly, M.) &#8212; Edward Elgar</div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Book Chapter</span><span class="pub-year">2025</span></div>
+        <div class="pub-title">Families Striving for Resilience in Belgium</div>
+        <div class="pub-authors">Gijbels, E., Uzunalioğlu, M., Bartova, A. &amp; Van Lancker, W.</div>
+        <div class="pub-journal">Families, Welfare States and Resilience (ed. Daly, M.) &#8212; Edward Elgar</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-cluster">
+    <div class="cluster-header">
+      <span class="cluster-icon">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+      </span>
+      <div>
+        <div class="cluster-label">Theme 03</div>
+        <div class="cluster-title">Gender, Governance &amp; EU Social Policy</div>
+      </div>
+    </div>
+    <div class="pub-list">
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Book Chapter</span><span class="pub-year">2024</span></div>
+        <div class="pub-title">The Administration of the European Commission</div>
+        <div class="pub-authors">Kassim, H., Connolly, S., Alayrac, P. &amp; Uzunalioğlu, M.</div>
+        <div class="pub-journal">Handbook on European Union Public Administration (ed. Brandsma, G.) &#8212; Edward Elgar</div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-meta"><span class="pub-type">Book Chapter</span><span class="pub-year">2022</span></div>
+        <div class="pub-title">Research Handbook on Leave Policy: Parenting and Social Inequalities in a Global Perspective</div>
+        <div class="pub-authors">O'Brien, M. &amp; Uzunalioğlu, M.</div>
+        <div class="pub-journal">Edward Elgar (eds Dobrotić, I., Blum, S. &amp; Koslowski, A.)</div>
+      </div>
+    </div>
+  </div>
+  </details>
+</section>
+<section id="contact" aria-labelledby="contact-heading">
+  <div class="contact-grid">
+    <div class="reveal">
+      <p class="section-label">Contact</p>
+      <h2 class="section-title" id="contact-heading">Let's work<br><em>together</em></h2>
+      <div class="divider"></div>
+      <p class="contact-intro">I welcome enquiries from multilateral organisations, governments, foundations, policy institutes and consultancies seeking independent expertise or collaborative delivery on commissioned projects.</p>
+      <div class="contact-detail">
+        <span class="contact-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D3557" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </span>
+        <a href="mailto:merveuzunali@gmail.com">merveuzunali@gmail.com</a>
+      </div>
+      <div class="contact-detail">
+        <span class="contact-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D3557" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </span>
+        <span>London, United Kingdom</span>
+      </div>
+      <div class="contact-detail">
+        <span class="contact-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D3557" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </span>
+        <a href="https://www.linkedin.com/in/merve-uzunalioglu-phd-83331953/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="contact-detail">
+        <span class="contact-icon">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1D3557" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </span>
+        <a href="https://calendly.com/merveuzunali/30min" target="_blank" rel="noopener">Schedule a meeting</a>
+      </div>
+    </div>
+    <div class="contact-cta reveal">
+      <h3>Commissioning or partnership enquiries</h3>
+      <p>Whether you are defining a new assignment, developing a proposal or assembling an expert team, I would be happy to discuss how I could contribute.</p>
+      <p>Email me with a short outline of your project, or schedule an introductory conversation using the link on this page.</p>
+      <a href="mailto:merveuzunali@gmail.com" class="cv-btn">
+        Discuss a project
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <span class="footer-logo">Dr. Merve Uzunalioğlu</span>
+  <span class="footer-note">London &middot; International advisory, research &amp; evaluation</span>
+</footer>
+
+<script>
+(function () {
+  var nav = document.getElementById('navbar');
+  function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 40); }
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive: true});
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var items = document.querySelectorAll('.reveal');
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.04});
+    document.documentElement.classList.add('js');
+    items.forEach(function (item) { observer.observe(item); });
+  }
+})();
+</script>
+</body>
+</html>
